@@ -2,6 +2,10 @@
   "name": "dsh-personality-control",
   "description": "Personality constraint plugin for DeepSeek Harness: a user-owned global prompt section edited from the Web settings page",
   "version": "0.1.0-rc.5",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Guan0923/dsh-personality-control.git"
+  },
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",
